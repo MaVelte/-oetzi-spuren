@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" role="img" aria-labelledby="t d">
+  <title id="t">Bronzesichel mit Holzgriff</title>
+  <desc id="d">Schematische Rekonstruktion. Die breite, gebogene Klinge hat innen eine Schneide. Der ergänzte Holzgriff sitzt an ihrem stumpfen Ende.</desc>
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f4d79a"/><stop offset=".35" stop-color="#c2a05c"/><stop offset=".73" stop-color="#ac8140"/><stop offset="1" stop-color="#d5b069"/>
+    </linearGradient>
+    <linearGradient id="w" x2="0" y2="1"><stop stop-color="#b57c4b"/><stop offset="1" stop-color="#77543d"/></linearGradient>
+  </defs>
+  <rect x="0" y="0" width="540" height="250" fill="#f8f4e8"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M85 130 C112 77 198 28 273 33 C330 36 367 71 390 114 L379 129 L354 140 C335 98 305 79 263 74 C205 66 143 90 85 130Z" fill="url(#b)" stroke="#5d4a2e" stroke-width="3"/>
+    <path d="M106 108 C183 32 309 5 369 99" fill="none" stroke="#dac490" stroke-width="3"/>
+    <path d="M91 126 C159 79 220 55 280 66 C318 73 342 91 362 125" fill="none" stroke="#846438" stroke-width="2"/>
+    <path d="M102 121 C194 58 298 47 346 119 C307 72 240 55 153 98Z" fill="#f0d18d" opacity=".7"/>
+    <path d="M349 119 Q357 106 374 103 Q381 102 386 110 C404 143 421 172 447 199 Q452 206 445 214 L431 223 Q425 226 419 219 C391 187 371 154 349 119Z" fill="url(#w)" stroke="#533e31" stroke-width="3"/>
+    <path d="M370 130 Q392 168 431 211 M379 131 Q405 177 438 207 M394 167 Q402 181 416 193" stroke="#694831" stroke-width="1.8" fill="none"/>
+    <path d="M354 126 L384 113 L388 122 L359 136Z" fill="#94724d" stroke="#654b32" stroke-width="2"/>
+    <path d="M360 128 L386 117" stroke="#bf9e72" stroke-width="2"/>
+  </g>
+</svg>

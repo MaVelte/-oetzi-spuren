@@ -1,0 +1,40 @@
+header nav { align-items: center; flex-wrap: wrap; }
+header nav .nav-extra { padding: .45rem .8rem; background: var(--teal); color: white; border-radius: .45rem; font-size: 1rem; }
+@media (max-width: 650px) {
+  header nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; }
+  header nav a { display: flex; align-items: center; justify-content: center; min-height: 44px; text-align: center; }
+}
+.metal-excursion { max-width: 64rem; margin-inline: auto; }
+.metal-excursion h1 { font-size: clamp(2rem, 4vw, 3.35rem); }
+.metal-timeline { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.metal-era { position: relative; border-top: .22rem solid var(--rust); padding-top: 1rem; min-width: 0; }
+.metal-era::before { content: ''; position: absolute; top: -.4rem; left: 0; width: .65rem; height: .65rem; background: var(--rust); border-radius: 50%; }
+.metal-era h2, .metal-reveal h2 { margin: 0 0 .25rem; font-size: 1.6rem; }
+.metal-sickle { margin: 0; }
+.metal-axe img, .metal-sickle img { display: block; width: 100%; height: clamp(8.5rem,17vw,12rem); object-fit: contain; border-radius: .4rem; }
+.metal-sickle img { background: #f8f4e8; border: 1px solid var(--line); }
+.metal-axe summary { display: block; cursor: pointer; position: relative; border-radius: .4rem; border: 1px solid var(--line); background: #faf9f4; }
+.metal-axe summary::-webkit-details-marker { display: none; }
+.metal-axe summary span { position: absolute; bottom: .45rem; left: .45rem; font-weight: 700; font-size: .92rem; background: #fffaf1; border: 1px solid var(--line); border-radius: .4rem; padding: .22rem .65rem; }
+.metal-axe[open] p { margin: .5rem 0; }
+.metal-quiz { border: 0; padding: 0; margin: 1rem 0 0; min-width: 0; }
+.metal-quiz legend { padding: 0; font: bold 1.5rem/1.25 Georgia,serif; margin: 0 0 .65rem; }
+.metal-options { display: flex; flex-wrap: wrap; gap: .6rem; }
+.metal-options button { display: inline-flex; align-items: center; gap: .45rem; min-height: 48px; color: var(--ink); background: #fffaf1; border: 1px solid #879a8e; border-radius: .5rem; font-size: 1rem; font-weight: 650; padding: .35rem .9rem; }
+.metal-options button span { font-size: 1.5rem; }
+.metal-options button[aria-pressed="true"] { color: white; background: var(--teal); }
+.metal-feedback:not(:empty) { margin: .7rem 0; }
+.metal-feedback:empty { margin: 0; }
+.metal-reveal { margin-top: .6rem; border-left: .25rem solid var(--gold); padding: .45rem 1rem; max-width: 45rem; }
+.metal-reveal p { margin: .5rem 0; }
+.metal-formula { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; font-weight: 650; }
+.metal-formula span, .metal-formula strong { padding: .15rem .55rem; border-radius: .3rem; background: #dfc6ad; }
+.metal-formula span:nth-child(2) { background: #dbded8; }
+.metal-formula strong { background: #e4cb91; }
+.metal-axe summary:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+@media (max-width: 580px) {
+  .metal-timeline { grid-template-columns: 1fr; gap: .65rem; }
+  .metal-era { border-top: 0; border-left: .2rem solid var(--rust); padding: 0 0 0 .75rem; }
+  .metal-era::before { top: .3rem; left: -.4rem; }
+  .metal-options { gap: .4rem; }
+}
